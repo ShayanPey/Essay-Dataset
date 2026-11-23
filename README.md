@@ -1,5 +1,7 @@
 # SEFORA
-This repository accompanies our paper, **SEFORA**: **S**tudent **E**ssays with **F**eedback C**or**pus **A**nd LLM Feedback Evaluation Framework, and provides the dataset, along with tools for parsing annotated PDF and DOCX files, a pipeline for generating LLM-based feedback on student essays, and UniMatch, a reference-based method for evaluating LLM-generated feedback. For full details, please refer to the paper.
+[![arXiv](https://img.shields.io/badge/arXiv-2607.00274-b31b1b.svg)](https://arxiv.org/abs/2607.00274)
+
+This repository accompanies our paper, [**SEFORA**: **S**tudent **E**ssays with **F**eedback C**or**pus **A**nd LLM Feedback Evaluation Framework](https://arxiv.org/abs/2607.00274), and provides the dataset, along with tools for parsing annotated PDF and DOCX files, a pipeline for generating LLM-based feedback on student essays, and UniMatch, a reference-based method for evaluating LLM-generated feedback. For full details, please refer to the paper.
 
 ## DISCLAIMER
 + **Content warning**: This dataset contains authentic student writing, including **vulgar** or **strong language**. We do not mask it, as doing so would alter the writer's voice and distort the feedback context.
@@ -24,6 +26,13 @@ SEFORA dataset consists of **564** student-written essay drafts, comprising 8,18
 Inline annotations are extracted from the annotated PDF/DOCX files and preserve original highlighting, along with associated comments, sticky notes, and strikeouts. The parser used for this extraction is provided in this repository.
 
 In addition to inline feedback, the dataset includes overall instructor evaluations, consisting of rubric-based grades and summary comments provided at the document level.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/acb20a25-b082-4f27-a72f-60f8b7a49b6c" alt="An annotated draft from SEFORA." width="700">
+  <br>
+  <em>An annotated draft from SEFORA.</em>
+</p>
+
 
 ### Direcotry Structure
 
