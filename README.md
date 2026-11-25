@@ -28,11 +28,10 @@ Inline annotations are extracted from the annotated PDF/DOCX files and preserve 
 In addition to inline feedback, the dataset includes overall instructor evaluations, consisting of rubric-based grades and summary comments provided at the document level.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/acb20a25-b082-4f27-a72f-60f8b7a49b6c" alt="An annotated draft from SEFORA." width="700">
+  <img src="https://github.com/user-attachments/assets/30859394-a89a-4fbc-8472-8bc4bfc9e721" alt="An annotated draft from SEFORA." width="700">
   <br>
   <em>An annotated draft from SEFORA.</em>
 </p>
-
 
 ### Direcotry Structure
 
