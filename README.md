@@ -1,5 +1,6 @@
 # SEFORA
 [![arXiv](https://img.shields.io/badge/arXiv-2607.00274-b31b1b.svg)](https://arxiv.org/abs/2607.00274)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-SEFORA-yellow)](https://huggingface.co/datasets/ShayanPey/SEFORA)
 
 This repository accompanies our paper, [**SEFORA**: **S**tudent **E**ssays with **F**eedback C**or**pus **A**nd LLM Feedback Evaluation Framework](https://arxiv.org/abs/2607.00274), and provides the dataset, along with tools for parsing annotated PDF and DOCX files, a pipeline for generating LLM-based feedback on student essays, and UniMatch, a reference-based method for evaluating LLM-generated feedback. For full details, please refer to the paper.
 
